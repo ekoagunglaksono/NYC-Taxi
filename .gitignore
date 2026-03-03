@@ -1,0 +1,8 @@
+*.bak
+*.json
+*.properties
+*.conf
+*.dat
+*.db
+.env
+*.pyc
